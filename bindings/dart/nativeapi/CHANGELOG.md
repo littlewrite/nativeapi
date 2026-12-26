@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Lower the minimum Dart SDK to 3.13 so Flutter 3.47 apps can consume 0.6.x without API changes. The experimental `standalone.dart` runner keeps its existing Dart 3.13-only support.
+
 - Dismiss lingering Omarchy notification banners on close. The Quickshell integration adds an invisible random suffix to each system notification title so identical titles can be dismissed independently.
 
 - Add desktop local notifications with subtitle, silent delivery, action buttons and Windows shortcut policy. **Breaking for exhaustive switches** on `NotificationEvent` — handle shown, closed and failed events.

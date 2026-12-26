@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Lower the minimum SDK to Dart 3.13 / Flutter 3.47. `package:nativeapi_flutter/windowing.dart` still targets Flutter 3.50's experimental windowing API.
+
 - Re-export local desktop notifications from `nativeapi`. Exhaustive switches on `NotificationEvent` need shown, closed and failed cases.
 
 ## 0.6.3

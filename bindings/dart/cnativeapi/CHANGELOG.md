@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Lower the minimum Dart SDK to 3.13 so Flutter 3.47 apps can use the 0.6.x bindings; the C ABI is unchanged.
+
 - Add desktop notification setup, local delivery, action labels and lifecycle events to the C ABI.
 
 - Windows builds now include GDI+ consistently with and without `NOMINMAX`, including the default Win32 backend ([#105](https://github.com/libnativeapi/nativeapi/issues/105)).
